@@ -52,3 +52,10 @@ In Settings → Pages, select GitHub Actions as the deployment source.
 ## Controls
 
 ↑ / ↓ select · Enter confirm · Esc back · click the name to go home
+
+
+
+
+## Log File:
+  -Revamping whole portfolio so it can load easily
+  
